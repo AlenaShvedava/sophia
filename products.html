@@ -8,7 +8,8 @@
 </head>
 <body>
   <header>
-    <img src="assets/bakery-logo_c.png" width="96" height="82"/>
+    <img src="assets/bakery-logo_c.png" width="96" height="82"
+         alt="North Star Bakery logo: a loaf of bread" />
     <strong>North Star Bakery</strong>
     <nav aria-label="main">
       <ul>
@@ -20,21 +21,25 @@
     </nav>
   </header>
 
-  <main> 
+  <main>
     <h1>Our Products</h1>
+
+    <div class="split">
     <figure>
-      <img src="assets/bakery-signature-loaf_c.png" width="400" height="400"/>
+      <img src="assets/bakery-signature-loaf_c.png" width="400" height="400"
+           alt="Our signature North Star bakery loaf: a dark rye, flour-dusted round loaf" />
       <figcaption>
         Our Signature Loaf: a dark rye, flour-dusted round loaf.
       </figcaption>
     </figure>
 
+    <div class="stack">
     <section aria-labelledby="bread">
       <h2 id="bread">Bread</h2>
-       <p>
+      <p>
         Slow-fermented loaves baked every morning.
       </p>
-      <ul>
+      <ul class="item-list">
         <li><strong>Classic Sourdough</strong></li>
         <li><strong>Seeded Whole Grain Sourdough</strong></li>
         <li><strong>San Sebastian Onion Bread</strong></li>
@@ -45,19 +50,21 @@
         <li><strong>Hazelnut Sourdough Bread</strong></li>
       </ul>
     </section>
-    
+
     <section aria-labelledby="pastries">
       <h2 id="pastries">Baked Goods</h2>
       <p>
         Cookies, pastries and sweet treats baked in small batches throughout the day.
       </p>
-      <ul>
+      <ul class="item-list">
         <li><strong>Butter Croissant</strong></li>
         <li><strong>Blueberry Muffin</strong></li>
         <li><strong>Chocolate Chunk Cookie</strong></li>
         <li><strong>Glazed Shortbread</strong></li>
       </ul>
     </section>
+    </div>
+    </div>
 
     <section aria-labelledby="cakes">
       <h2 id="cakes">Cakes</h2>
@@ -65,7 +72,7 @@
         Whole cakes for birthdays, weddings and every celebration in between.
         Order at least 48 hours ahead.
       </p>
-      <ul>
+      <ul class="item-list">
         <li><strong>Vanilla Cake</strong></li>
         <li><strong>Chocolate Cake</strong></li>
         <li><strong>Cheesecake</strong> (New York, Strawberry, Caramel-Peanut, Oreo)</li>
@@ -76,9 +83,10 @@
         <li><strong>Lemon Drizzle Loaf Cake</strong></li>
         <li><strong>Custom &amp; Celebration Cakes</strong></li>
       </ul>
-       <h3>Fillings</h3>
+
+      <h3>Fillings</h3>
       <p>Choose a filling for your cake:</p>
-      <ul>
+      <ul class="item-list">
         <li><strong>Vanilla Cloud</strong></li>
         <li><strong>Pistachio-Raspberry</strong></li>
         <li><strong>Snickers</strong></li>
@@ -89,15 +97,12 @@
         <li><strong>Strawberry-Lime</strong></li>
       </ul>
       <p>Tell us which filling you'd like when you place your order.</p>
-      <p><a href="contacts.html">Place an Order</a></p>
+      <p><a class="button" href="contact.html">Place an Order</a></p>
     </section>
-
   </main>
 
   <footer>
     <p>&copy; 2026 North Star Bakery. All rights reserved.</p>
   </footer>
-
 </body>
-
 </html>

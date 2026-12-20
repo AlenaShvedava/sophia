@@ -8,9 +8,13 @@
 </head>
 
 <body>
-  <audio src="assets/bakery-welcome_c.mp3" autoplay preload="auto"></audio>
+  <audio src="assets/bakery-welcome_c.mp3" autoplay preload="auto">
+    Your browser does not support audio.
+    <a href="assets/bakery-welcome_c.mp3">Download the welcome sound (MP3)</a> instead.
+  </audio>
   <header>
-    <img src="assets/bakery-logo_c.png" width="96" height="82"/>
+    <img src="assets/bakery-logo_c.png" width="96" height="82"
+         alt="North Star Bakery logo: a loaf of bread" />
     <strong>North Star Bakery</strong>
     <nav aria-label="main">
       <ul>
@@ -21,31 +25,28 @@
       </ul>
     </nav>
   </header>
+
   <main>
-    <section aria-labelledby="welcome">
-       <video src="assets/bakery-behind-scenes_c.mp4" width="100%" autoplay loop muted
-      preload="metadata" controls 
-        disablepictureinpicture>
-            Welcome to North Star Bakery! Our video shows our bakers taking fresh 
-            loaves out of the oven. 
-            <h1 id="welcome">Welcome to North Star Bakery</h1>
-            <p>
-               We're so glad you stopped by! 
-               Every morning before sunrise our bakers
-               are here to bring you fresh bread and pastries made
-               from scratch. Come early and grab a warm, fresh loaf straight to your breakfast table.
-            </p>
-          </video>
-           <h1 id="welcome">Welcome to North Star Bakery</h1>
+    <section class="hero" aria-labelledby="welcome">
+      <video src="assets/bakery-behind-scenes_c.mp4"
+             autoplay loop playsinline preload="auto"
+             disablepictureinpicture>
+        Welcome to North Star Bakery! Our video shows our bakers taking fresh
+        loaves out of the oven.
+        Your browser does not support embedded video.
+        <a href="assets/bakery-behind-scenes_c.mp4">Download our video welcome message (MP4)</a> instead.
+      </video>
+      <h1 id="welcome">Welcome to North Star Bakery</h1>
       <p>
-        We're so glad you stopped by! 
+        We're so glad you stopped by!<br />
         Every morning before sunrise our bakers
         are here to bring you fresh bread and pastries made
-        from scratch. Come early and grab a warm, fresh loaf straight to your breakfast table.
+        from scratch.<br />
+        Come early and grab a warm, fresh loaf straight to your breakfast table.
       </p>
     </section>
 
-    <section aria-labelledby="strengths">
+    <section class="half" aria-labelledby="strengths">
       <h2 id="strengths">What we're known for</h2>
       <p>
         Neighbors keep coming back for:
@@ -59,7 +60,7 @@
       <p><a href="products.html">See all our products</a></p>
     </section>
 
-    <section aria-labelledby="featured">
+    <section class="half" aria-labelledby="featured">
       <h2 id="featured">Featured item of the week</h2>
       <h3>Cookie Box</h3>
       <picture>
@@ -73,32 +74,35 @@
         shortbread and glazed butter biscuits. Perfect for sharing or as a gift.
         $5.45 this week only.
       </p>
-      <p><a href="contacts.html">Reserve a box</a></p>
+      <p><a class="button" href="contact.html">Reserve a box</a></p>
     </section>
 
     <section aria-labelledby="hours">
       <h2 id="hours">Hours &amp; location</h2>
-      <h3>Opening hours</h3>
-      <p>
-        Monday - Saturday
-        5:00 am - 10:00 am <br />
-        Sunday: Closed
-      </p>
-      <h3>Find us</h3>
-      <address>
-        North Star Bakery<br />
-        123 Main Street<br />
-        Salt-Lake-City, UT<br />
-        Phone: <a href="tel:+15555550123">(555) 555-0123</a>
-      </address>
-      <p><a href="contacts.html">Contact us</a> with questions or special orders.</p>
+      <div class="cols">
+        <div>
+          <h3>Opening hours</h3>
+          <p>
+            Monday - Saturday: 5:00 am - 10:00 am<br />
+            Sunday: Closed
+          </p>
+        </div>
+        <div>
+          <h3>Find us</h3>
+          <address>
+            North Star Bakery<br />
+            123 Main Street<br />
+            Salt-Lake-City, UT<br />
+            Phone: <a href="tel:+15555550123">(555) 555-0123</a>
+          </address>
+        </div>
+      </div>
+      <p><a href="contact.html">Contact us</a> with questions or special orders.</p>
     </section>
-    
   </main>
 
   <footer>
     <p>&copy; 2026 North Star Bakery. All rights reserved.</p>
   </footer>
-
 </body>
 </html>
